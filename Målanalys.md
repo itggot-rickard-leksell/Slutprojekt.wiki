@@ -9,11 +9,16 @@ Rickard Leksell
 
 ### Målgrupper och deras mål
 
-Målgruppen för denna tjänst är främst ungdomar med smartphones, eller datorer. Målen för dessa människor är att kunna dela med sig om sina saker, samt lätt kunna följa andra personer för att ta del av deras liv och deras händelser.   
+Målgruppen för denna tjänst är främst ungdomar med smartphones, eller datorer. Men äldre har allt mer börjat använda sig av sociala medier under åren, vilket gör att Photeos målgrupp är hyfsat bred. Målen för dessa människor är att kunna dela med sig om sina saker, samt lätt kunna följa andra personer för att ta del av deras liv och deras händelser.   
 
 ### Företagets mål
 
+Målet för Photeo är att kunna ge nutidens sociala-mediefantaster en snygg och funktionell tjänst att spendera delar av sin fritid på. Photeo vill ha en så gästvänlig sida som möjligt så att användarna av tjänsten lätt fattar hur allting på sidan fungerar, så att inga onödiga problem uppstår.
+
 ### Konflikter
+
+Då Photeo skall vara lämplig för en sådan stor målgrupp som den har, bör...
+
 
 ### Lärdomar
 Jag har lärt mig mer om spritesheets.
