@@ -45,6 +45,8 @@ Om kanterna skall vara **rundade** skall de vara någon av nedanstående:
 
 **Text:** Text som leder till andra sidor i footer skall ha storleken **24px** samt vara **bold**.
 
+**Bilder:** Eventuella bilder skall vara **35x35**.
+
 ## Sökruta
 
 **Höjd:** Sökrutor skall ha höjden **35px.**
