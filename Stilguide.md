@@ -60,8 +60,7 @@ Om kanterna skall vara **rundade** skall de vara någon av nedanstående:
 
 **Färg:** Bakgrunden på en lista skall vara den **primära färgen Lavender**.
 
-**Ikoner:** En lista med information skall alltid ha en informations-ikon till höger som man kan klicka på för att läsa mer. Ikonenerna i listan skall vara **18x18** och ha en **50% opacity.**
-
+**Ikoner:** En lista med information skall alltid ha en informations-ikon till höger som man kan klicka på för att läsa mer. Listor skall också ha en passande bild i början av varje listobjekt. Ikonerna i listan (informations-ikon) skall vara **18x18**. Bilderna i varje listobjekt skall antingen vara **60x60** eller **80x80**, beroende på enhet. 
 
 ## Navigation
 
