@@ -45,11 +45,8 @@ Om kanterna skall vara **rundade** skall de vara någon av nedanstående:
 ## Knappar
 
 **Höjd:** Knappar på både mobil och desktop ska ha någon av följande höjd:
-* 24px
-* 30px
-* 32px
-* 42px
-* 92px
+* 21px
+* 36px
 
 **Färg:** Alla knappar ska ha bakgrundsfärgen **#F2F2F2** eller **vit/#FFFFFF**
 
