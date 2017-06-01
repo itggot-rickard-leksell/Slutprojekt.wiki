@@ -36,17 +36,11 @@ Om kanterna skall vara **rundade** skall de vara någon av nedanstående:
  
 **Färg:** Den primära färgen för Photeo är **"Lavender"**, denna färg skall användas i actionbaren.
 
-**Textstorlek:** Text inuti actionbaren skall ha storleken **25px.**
-
-**Textfärg:** För att få bra kontrast skall text i actionbar vara **svart/#000000.**
-
 ## Sökruta
 
-**Höjd:** Sökrutor skall ha höjden **40px.**
+**Höjd:** Sökrutor skall ha höjden **35px.**
 
-**Ikoner:** Sökrutors ikoner skall vara **24x24.**
-
-**Text:** Storlek skall vara 19px och färg skall vara **#95989A.**
+**Text:** Storlek skall vara 22px, och börja 6px från vänstra kanten.
 
 ## Knappar
 
