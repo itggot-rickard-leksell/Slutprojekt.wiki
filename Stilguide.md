@@ -27,8 +27,10 @@ Om kanterna skall vara **rundade** skall de vara någon av nedanstående:
 * **Offset-x: 0, Offset-y: 0, Blur-radius: 2, Färg: svart**  
 * **Offset-x: 0, Offset-y: 0, Blur-radius: 5, Färg svart**
 * **Offset-x: 0, Offset-y: 2, Blur-radius: 5, Färg svart** 
-* **Offset-x: 1, Offset-y: 1, Blur-radius: 1, Färg svart**     
+* **Offset-x: 1, Offset-y: 1, Blur-radius: 1, Färg svart** 
 
+###  Bas-layout
+   
 ## Header
 **Höjd:** Höjden på header skall alltid vara **70px**.
  
