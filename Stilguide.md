@@ -29,15 +29,12 @@ Om kanterna skall vara **rundade** skall de vara någon av nedanstående:
 * **Offset-x: 0, Offset-y: 2, Blur-radius: 5, Färg svart** 
 * **Offset-x: 1, Offset-y: 1, Blur-radius: 1, Färg svart**     
 
-**Avdelare/Dividers:** Mellan varje objekt i en lista/stegutföranden skall det finnas en avdelare. Bredden på denna skall vara hela listans bredd, och ha färgen #95989A. 
-
-
-## Actionbar
-**Höjd:** Höjden på actionbaren skall alltid vara **75px**, både på mobil och desktop. 
+## Header
+**Höjd:** Höjden på actionbaren skall alltid vara **70px**.
  
-**Ikoner:** Ikoner som befinner sig inuti actionbaren skall ha storleken **24x24.** 
+**Ikoner:** Ikoner som befinner sig inuti actionbaren skall ha storleken **28x28.** eller **54x54**. 
  
-**Färg:** Den primära färgen för Cab+ är **#F2F2F2**, denna färg skall användas i actionbaren.
+**Färg:** Den primära färgen för Photeo är **"Lavender"**, denna färg skall användas i actionbaren.
 
 **Textstorlek:** Text inuti actionbaren skall ha storleken **25px.**
 
