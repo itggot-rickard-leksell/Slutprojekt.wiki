@@ -21,11 +21,13 @@ Om kanterna skall vara **rundade** skall de vara någon av nedanstående:
 
 **Textfärg:** Färger som får användas för text är följande:
 * **Svart/#000000**
-* Blå
+* **Blå**
 
 **Skugga:** Om någonting skall ha en skugga, måste någon av dessa användas:
-* **Offset-x: 0, Offset-y: 3, Blur-radius: 6, Färg: #888888**  
-* **Offset-x: 0, Offset-y: 7, Blur-radius: 10, Färg #888888**  
+* **Offset-x: 0, Offset-y: 0, Blur-radius: 2, Färg: svart**  
+* **Offset-x: 0, Offset-y: 0, Blur-radius: 5, Färg svart**
+* **Offset-x: 0, Offset-y: 2, Blur-radius: 5, Färg svart** 
+* **Offset-x: 1, Offset-y: 1, Blur-radius: 1, Färg svart**     
 
 **Avdelare/Dividers:** Mellan varje objekt i en lista/stegutföranden skall det finnas en avdelare. Bredden på denna skall vara hela listans bredd, och ha färgen #95989A. 
 
