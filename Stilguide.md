@@ -61,7 +61,7 @@ Om kanterna skall vara **rundade** skall de vara någon av nedanstående:
 * 21px
 * 36px
 
-**Färg:* Knappar ska ha en gråaktig bakgrundsfärg. 
+**Färg:** Knappar ska ha en gråaktig bakgrundsfärg. 
 
 ## Stegutföranden/Steppers
 
