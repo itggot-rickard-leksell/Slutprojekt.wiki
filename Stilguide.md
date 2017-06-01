@@ -56,14 +56,9 @@ Om kanterna skall vara **rundade** skall de vara någon av nedanstående:
 
 **Text:** Stegens huvudtext (beskrivning) skall vara färgen **svart**. Storleken på dessa skall alla vara **28px**.
 
-
-**Centrering:** Ikoner, text och annat skall vara centrerat i y-led för varje steg.
-
 ## Lista
-Listor skall ha en subheader som visar information om listan. 
-**Subheader:** Listans subheader skall ha höjden **36px** och ha samma bredd som listan.
 
-**Färg:** Bakgrunden på en lista skall vara vit/#FFFFFF.
+**Färg:** Bakgrunden på en lista skall vara den **primära färgen Lavender**.
 
 **Ikoner:** En lista med information skall alltid ha en informations-ikon till höger som man kan klicka på för att läsa mer. Ikonenerna i listan skall vara **18x18** och ha en **50% opacity.**
 
