@@ -1,4 +1,4 @@
-# Photeo Stilguide - INTE GLÖMMA ATT LÄGGA IN BILDER SOM EXEMPEL
+# Photeo Stilguide - INTE GLÖMMA ATT LÄGGA IN BILDER SOM EXEMPEL OCH SKISSER
 
 ## Allmäna riktlinjer
 
