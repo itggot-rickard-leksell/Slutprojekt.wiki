@@ -30,11 +30,18 @@ Om kanterna skall vara **rundade** skall de vara någon av nedanstående:
 * **Offset-x: 1, Offset-y: 1, Blur-radius: 1, Färg svart**     
 
 ## Header
-**Höjd:** Höjden på actionbaren skall alltid vara **70px**.
+**Höjd:** Höjden på header skall alltid vara **70px**.
  
-**Ikoner:** Ikoner som befinner sig inuti actionbaren skall ha storleken **28x28.** eller **54x54**. 
+**Ikoner:** Ikoner som befinner sig inuti header skall ha storleken **28x28.** eller **54x54**. 
  
-**Färg:** Den primära färgen för Photeo är **"Lavender"**, denna färg skall användas i actionbaren.
+**Färg:** Den primära färgen för Photeo är **"Lavender"**, denna färg skall användas för headern.
+
+## Footer
+**Höjd:** Höjd på footer skall vara **46px**.
+
+**Ikoner**: I en footer skall eventuella ikoner vara **32x32**.
+
+**Text:** Text som leder till andra sidor i footer skall ha storleken **24px** samt vara **bold**.
 
 ## Sökruta
 
@@ -62,11 +69,7 @@ Om kanterna skall vara **rundade** skall de vara någon av nedanstående:
 
 **Ikoner:** En lista med information skall alltid ha en informations-ikon till höger som man kan klicka på för att läsa mer. Listor skall också ha en passande bild i början av varje listobjekt. Ikonerna i listan (informations-ikon) skall vara **18x18**. Bilderna i varje listobjekt skall antingen vara **60x60** eller **80x80**, beroende på enhet. 
 
-## Navigation
 
-**Ikoner**: Vid navigationssidan skall ikonerna vara **24x24** och ha en margin på **16px** från vänstra kanten.
-
-**Text:** Text som leder till andra sidor i navigationssidan skall ha storleken **36px** och ha en **80% opacity.**
 
 
 
