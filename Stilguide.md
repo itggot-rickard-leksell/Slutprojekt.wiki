@@ -48,11 +48,14 @@ Om kanterna skall vara **rundade** skall de vara någon av nedanstående:
 * 21px
 * 36px
 
-**Färg:** Alla knappar ska ha bakgrundsfärgen **#F2F2F2** eller **vit/#FFFFFF**
+**Färg:* Knappar ska ha en gråaktig bakgrundsfärg. 
 
 ## Stegutföranden/Steppers
 
-**Ikoner:** Varje  skall innehålla bilder som representerar varje listobjekt. Storleken på dessa skall vara **24x24** med en margin från vänstra kanten på **7px.**
+**Alla steg skall vara numrerade** 
+
+**Text:** Stegens huvudtext (beskrivning) skall vara färgen **svart**. Storleken på dessa skall alla vara **28px**.
+
 
 **Centrering:** Ikoner, text och annat skall vara centrerat i y-led för varje steg.
 
