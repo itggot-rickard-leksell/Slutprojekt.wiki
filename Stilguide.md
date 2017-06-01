@@ -13,20 +13,15 @@ Om kanterna skall vara **rundade** skall de vara någon av nedanstående:
 * 80px
 * 100px
 
-**Text:** All text som används får bara bestå av dessa fem olika fonts:   
-* Ebrima  
-* BigNoodleTitling  
-* Franklin Gothic  
-* Segoe UI.  
-* Yo Gothic
+**Text:** All text som används får bara bestå av dessa fonts:   
+* Arial  
+* Times  
+* Baloo 
+* Muli  
 
 **Textfärg:** Färger som får användas för text är följande:
 * **Svart/#000000**
-* Grå: **#95989A, #848484, #828282**
-* Röd: **#FF0000**
-* Grön: **#209A18**
-* Blå: **#2C3C7A**
-
+* Blå
 
 **Skugga:** Om någonting skall ha en skugga, måste någon av dessa användas:
 * **Offset-x: 0, Offset-y: 3, Blur-radius: 6, Färg: #888888**  
