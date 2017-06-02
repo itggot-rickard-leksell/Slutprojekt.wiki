@@ -13,7 +13,7 @@ Målgruppen för denna tjänst är främst ungdomar med smartphones, eller dator
 
 ### Företagets mål
 
-Målet för Photeo är att kunna ge nutidens sociala-mediefantaster en snygg och funktionell tjänst att spendera delar av sin fritid på. Photeo vill ha en så gästvänlig sida som möjligt så att användarna av tjänsten lätt fattar hur allting på sidan fungerar, så att inga onödiga problem uppstår.
+Målet för Photeo är att kunna ge nutidens sociala-mediefantaster en snygg, funktionell och intressant tjänst att spendera delar av sin fritid på. Photeo vill också ha en så modern och attraktiv "look" som möjligt, så att folk lätt får upp ögonen för tjänsten och vill veta mer om vad sidan/applikationen handlar om, vid första "ögonkastet".  
 
 ### Konflikter
 
