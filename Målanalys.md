@@ -17,7 +17,9 @@ Målet för Photeo är att kunna ge nutidens sociala-mediefantaster en snygg, fu
 
 ### Konflikter
 
-Photeo vill vara ett så attraktivt och modernt gränssnitt som möjligt, medan användarna också lätt vill kunna förstå och ta sig runt på sidan, vilket ibland kan leda till problem. Då Photeo skall vara lämplig för en sådan stor målgrupp som den har, löser vi detta problemet genom att göra gränssnittet så lättförståndligt och "rent", så att så många som möjligt snabbt får grepp av hur man tar sig fram som möjligt. För att kompromissa företagets mål och användarnas mål, använder Photeos tjänster av bland de snyggaste men också de hyfsat lättlästa typsnitten på sin tjänst, så att användarna enkelt kan läsa vad som står och vad de skall göra näst. Att användarna lätt vet hur de skall navigera sig är också ett väldigt viktigt mål, både för användarna och företaget i sig. Detta har vi löst genom att  
+Photeo vill vara ett så attraktivt och modernt gränssnitt som möjligt, medan användarna också lätt vill kunna förstå och ta sig runt på sidan, vilket ibland kan leda till problem. Då Photeo skall vara lämplig för en sådan stor målgrupp som den har, löser vi detta problemet genom att göra gränssnittet så lättförståndligt och "rent", så att så många som möjligt snabbt får grepp av hur man tar sig fram på tjänsten. För att kompromissa företagets mål och användarnas mål, använder Photeos tjänster av de snyggaste men också lättlästa typsnitten på sin tjänst, så att användarna enkelt kan se vad som står och vad de skall göra härnäst. 
+
+Att användarna lätt vet hur de skall navigera sig är också ett väldigt viktigt mål, både för användarna och företaget i sig. Detta kommer vi lösa genom att på desktop och tablet-versionen ha en fast footer med hyfsat stor och lättläst text som leder till de andra sidorna. Som nämnts innan satsar Photeo på en så modern look som möjligt, och kommer därför på mobil-versionen istället använda sig av bilder för navigeringen. Detta kan skapa problem för vissa, men för att lösa detta har vi anpassat vårt gränssnitt så att navigeringsbilderna 
 
 
 ### Lärdomar
