@@ -9,7 +9,7 @@ Rickard Leksell
 
 ### Målgrupper och deras mål
 
-Målgruppen för denna tjänst är främst ungdomar med smartphones, eller datorer. Men äldre har allt mer börjat använda sig av sociala medier under åren, vilket gör att Photeos målgrupp är hyfsat bred. Målen för dessa människor är att kunna dela med sig om sina saker, samt lätt kunna följa andra personer för att ta del av deras liv och deras händelser.   
+Målgruppen för denna tjänst är främst ungdomar med smartphones, eller datorer. Men äldre har allt mer börjat använda sig av sociala medier under åren, vilket gör att Photeos målgrupp är hyfsat bred. Målen för dessa människor är att kunna dela med sig om sina saker, samt lätt kunna följa andra personer för att ta del av deras liv och händelser. Allt detta skall de kunna göra utan att stötta på några stora problem, eller behöva "leta sig fram". Ett mål för dem är då att de tydligt och enkelt skall kunna fatta HUR de skall begära sig åt för att gör det dem är ute efter på tjänsten. 
 
 ### Företagets mål
 
@@ -17,9 +17,7 @@ Målet för Photeo är att kunna ge nutidens sociala-mediefantaster en snygg och
 
 ### Konflikter
 
-Då Photeo skall vara lämplig för en sådan stor målgrupp som den har, bör
-
-Det kan även uppstå konflikter med användaranpassningen för hemsidan och appen. Då Cab+ har såpass bred målgrupp kan det bli svårt att anpassa den för väldigt många. Därav bör man göra ett så vanligt gränssnitt som möjligt, så att funktionerna på appen lätt framgår för användarna.
+Photeo vill vara ett så attraktivt och modernt gränssnitt som möjligt, medan användarna också lätt vill kunna förstå och ta sig runt på sidan, vilket ibland kan leda till problem. Då Photeo skall vara lämplig för en sådan stor målgrupp som den har, löser vi detta problemet genom att göra gränssnittet så lättförståndligt och "rent", så att så många som möjligt snabbt får grepp av hur man tar sig fram som möjligt. För att kompromissa företagets mål och användarnas mål, använder Photeos tjänster av bland de snyggaste men också de hyfsat lättlästa typsnitten på sin tjänst, så att användarna enkelt kan läsa vad som står och vad de skall göra näst. Att användarna lätt vet hur de skall navigera sig är också ett väldigt viktigt mål, både för användarna och företaget i sig. Detta har vi löst genom att  
 
 
 ### Lärdomar
