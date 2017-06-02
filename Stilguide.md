@@ -40,9 +40,11 @@ Om kanterna skall vara **rundade** skall de vara någon av nedanstående:
  
 **Färg:** Den primära färgen för Photeo är **"Lavender"**, denna färg skall användas för headern.
 
-
-
 ## Footer
+![MobileFooter](http://i.imgur.com/E1TGgaU.png)
+![DesktopFooter](http://i.imgur.com/MU3BV2A.png)
+
+
 **Höjd:** Höjd på footer skall vara **46px**.
 
 **Ikoner**: I en footer skall eventuella ikoner vara **32x32**.
@@ -52,6 +54,8 @@ Om kanterna skall vara **rundade** skall de vara någon av nedanstående:
 **Bilder:** Eventuella bilder skall vara **35x35**.
 
 ## Sökruta
+![SearchBar](http://i.imgur.com/ndpxLHs.png)
+
 
 **Höjd:** Sökrutor skall ha höjden **35px.**
 
