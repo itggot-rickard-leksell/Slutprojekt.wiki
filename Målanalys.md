@@ -21,7 +21,7 @@ Photeo vill vara ett så attraktivt och modernt gränssnitt som möjligt, medan 
 
 Att användarna lätt vet hur de skall navigera sig är också ett väldigt viktigt mål, både för användarna och företaget i sig. Detta kommer vi lösa genom att på desktop och tablet-versionen ha en fast footer med hyfsat stor och lättläst text som leder till de andra sidorna. Som nämnts innan satsar Photeo på en så modern look som möjligt, och kommer därför på mobil-versionen istället använda sig av bilder för navigeringen. Detta kan skapa problem för vissa, men för att lösa detta så bra som möjligt kommer vi anpassat vårt gränssnitt så att navigeringsbilderna är de vanligaste och mest återkommande ikonerna, vilket leder till att många av användarna kommer fatta vad de betyder. Vi kommer även försöka hitta de mest passande ikonerna för varje sida, så att det ännu tydligare framgår vilken bild som leder vart. 
 
-
+Att många av användarna har någon form av nedsatt syn är också något som är vanligt, vilket vi också kommer ta hänsyn till vid utformningen av gränssnittet. För att undvika dessa typer av problem kommer vi använda oss av mycket kontrast både på innehåll och text. Exempel på detta är att vår huvudbakgrundsfärg är vit, medan huvudtexten skall vara svart. Detta gör att alla lätt kan se vad som står på sidan, vid användning av tjänsten.  
 
 
 ### Lärdomar
