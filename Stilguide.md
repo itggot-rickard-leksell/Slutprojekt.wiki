@@ -32,11 +32,15 @@ Om kanterna skall vara **rundade** skall de vara någon av nedanstående:
 # Bas-layout
    
 ## Header
+![Header](http://i.imgur.com/5V0crCS.png)
+
 **Höjd:** Höjden på header skall alltid vara **70px**.
  
 **Ikoner:** Ikoner som befinner sig inuti header skall ha storleken **28x28.** eller **54x54**. 
  
 **Färg:** Den primära färgen för Photeo är **"Lavender"**, denna färg skall användas för headern.
+
+
 
 ## Footer
 **Höjd:** Höjd på footer skall vara **46px**.
