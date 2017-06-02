@@ -1,4 +1,4 @@
-# Målanalys
+# Målanalys - INTE GLÖMMA ATT KOMMENTERA ATT JAG INTE ANVÄNT MYCKET JAVASCRIPT
 
 ### Företag
 
