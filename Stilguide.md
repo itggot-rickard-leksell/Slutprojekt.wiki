@@ -64,6 +64,7 @@ Om kanterna skall vara **rundade** skall de vara någon av nedanstående:
 # Komponenter
 
 ###  Knappar
+![Button](http://i.imgur.com/tYgemgW.png)
 
 **Höjd:** Knappar på både mobil och desktop ska ha någon av följande höjd:
 * 21px
@@ -72,12 +73,16 @@ Om kanterna skall vara **rundade** skall de vara någon av nedanstående:
 **Färg:** Knappar ska ha en gråaktig bakgrundsfärg. 
 
 ## Stegutföranden/Steppers
+![Steps](http://i.imgur.com/Sip3U6l.png)
+
 
 **Alla steg skall vara numrerade** 
 
 **Text:** Stegens huvudtext (beskrivning) skall vara färgen **svart**. Storleken på dessa skall alla vara **28px**.
 
 ## Lista
+![List](http://i.imgur.com/Jy5ii0e.png)
+
 
 **Färg:** Bakgrunden på en lista skall vara den **primära färgen Lavender**.
 
